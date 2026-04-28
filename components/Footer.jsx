@@ -31,8 +31,8 @@ export default function Footer() {
       <div className="section-shell grid gap-10 md:grid-cols-2 lg:grid-cols-[1.3fr_0.8fr_0.8fr_0.75fr_1fr]">
         <div>
           <div className="flex items-center gap-3">
-            <Image src={siteConfig.logo} alt="StackSphere Logo" width={48} height={48} className="h-12 w-12 object-contain" />
-            <span className="text-xl font-black text-slateText dark:text-white">StackSphere</span>
+            <Image src={siteConfig.logo} alt="Stackovia Logo" width={48} height={48} className="h-12 w-12 object-contain" />
+            <span className="text-xl font-black text-slateText dark:text-white">Stackovia</span>
           </div>
           <p className="mt-4 max-w-sm text-sm leading-7 text-slate-600 dark:text-slate-300">
             A modern software development brand building custom websites, dashboards, ERP systems, school platforms, e-commerce apps, and full-stack digital solutions.
@@ -61,7 +61,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="section-shell mt-10 border-t border-slate-200 pt-6 text-sm text-slate-500 dark:border-slate-800 dark:text-slate-400">
-        © 2026 StackSphere. All rights reserved.
+        © 2026 Stackovia. All rights reserved.
       </div>
     </footer>
   );

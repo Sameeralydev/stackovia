@@ -20,7 +20,7 @@ export default function Pricing() {
           {packages.map((item) => (
             <article key={item.name} className={`card relative p-7 ${item.featured ? "border-cyan shadow-glow" : ""}`}>
               {item.featured && <span className="absolute right-6 top-6 rounded-full bg-cyan/10 px-3 py-1 text-xs font-black text-cyan">Popular</span>}
-              <h3 className="text-2xl font-black text-slateText dark:text-white">{item.name}</h3>
+              <h3 className="font-heading text-2xl font-black leading-[1.15] text-slateText dark:text-white">{item.name}</h3>
               <p className="mt-2 text-sm font-bold text-blue dark:text-cyan">{item.note}</p>
               <ul className="mt-7 space-y-4">
                 {item.features.map((feature) => (

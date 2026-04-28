@@ -10,7 +10,7 @@ export default function Industries() {
         <span className="eyebrow">Industries</span>
         <h2 className="section-title">Industries We Help</h2>
         <p className="section-copy">
-          StackSphere designs software interfaces around the way each business actually works, from sales and operations to school administration and online stores.
+          Stackovia designs software interfaces around the way each business actually works, from sales and operations to school administration and online stores.
         </p>
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {industries.map((industry, index) => {

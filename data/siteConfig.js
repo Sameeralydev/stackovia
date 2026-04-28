@@ -1,9 +1,9 @@
 export const siteConfig = {
-  name: "StackSphere",
-  logo: "/assets/stackspherelogo.png",
-  email: "stacksphere@example.com",
-  phone: "+92 300 0000000",
-  whatsapp: "+92 300 0000000",
+  name: "Stackovia",
+  logo: "/assets/stackoviaLogo.png",
+  email: "stackovia@gmail.com",
+  phone: "03245676233",
+  whatsapp: "03407867851",
   socials: {
     linkedin: "#",
     instagram: "#",

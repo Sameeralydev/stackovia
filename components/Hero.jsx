@@ -30,13 +30,13 @@ export default function Hero() {
       <div className="section-shell relative z-10 grid min-h-[90vh] items-center gap-14 pb-20 pt-32 lg:min-h-screen lg:grid-cols-[1.02fr_0.98fr] lg:pt-40">
         <motion.div initial={{ opacity: 0, y: 26 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }}>
           <span className="mb-5 inline-flex items-center rounded-full border border-cyan/30 bg-white/10 px-4 py-2 text-sm font-bold text-cyan shadow-sm backdrop-blur">
-            <Sparkles className="mr-2 h-4 w-4" /> Premium software development agency
+            <Sparkles className="mr-2 h-4 w-4" /> Custom Coded Web Solutions for Modern Businesses
           </span>
-          <h1 className="max-w-5xl text-4xl font-black leading-[1.04] tracking-tight text-white sm:text-5xl lg:text-7xl">
-            Engineering Digital Products That Help <span className="bg-gradient-to-r from-cyan to-blue bg-clip-text text-transparent">Businesses Scale</span>
+          <h1 className="font-heading max-w-5xl text-4xl font-black leading-[1.05] text-white sm:text-5xl lg:text-7xl">
+            We Build Fast, Custom-Coded <span className="bg-gradient-to-r from-cyan to-blue bg-clip-text text-transparent">Web Solutions</span>
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-slate-200">
-            StackSphere builds custom websites, dashboards, ERP systems, school platforms, e-commerce stores, and full-stack web applications with clean code, modern UI, and scalable architecture.
+            Stackovia creates modern websites, web apps, dashboards, ERP systems, and business software using clean code and scalable technologies.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <button type="button" onClick={openFloatingContact} className="gradient-button">Let&apos;s Talk Business <ArrowRight className="ml-2 h-4 w-4" /></button>
@@ -65,9 +65,9 @@ export default function Hero() {
               <div className="absolute inset-0 opacity-20 grid-bg" />
               <div className="relative flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <Image src={siteConfig.logo} alt="StackSphere Logo" width={42} height={42} className="h-11 w-11 object-contain" />
+                  <Image src={siteConfig.logo} alt="Stackovia Logo" width={42} height={42} className="h-11 w-11 object-contain" />
                   <div>
-                    <p className="text-sm font-black">StackSphere Build System</p>
+                    <p className="text-sm font-black">Stackovia Build System</p>
                     <p className="text-xs text-slate-400">Strategy, UI, code, delivery</p>
                   </div>
                 </div>

@@ -30,8 +30,8 @@ export default function Navbar() {
     <header className={`fixed inset-x-0 top-0 z-50 transition ${scrolled ? "border-b border-slate-200/70 bg-white/86 shadow-sm backdrop-blur-xl dark:border-slate-800/70 dark:bg-navy/88" : "bg-transparent"}`}>
       <nav className="section-shell flex h-20 items-center justify-between" aria-label="Main navigation">
         <a href="#home" className="flex items-center gap-3" onClick={closeMobile}>
-          <Image src={siteConfig.logo} alt="StackSphere Logo" width={48} height={48} priority className="h-12 w-12 object-contain" />
-          <span className="text-xl font-black tracking-tight text-slateText dark:text-white">StackSphere</span>
+          <Image src={siteConfig.logo} alt="Stackovia Logo" width={48} height={48} priority className="h-12 w-12 object-contain" />
+          <span className="text-xl font-black tracking-tight text-slateText dark:text-white">Stackovia</span>
         </a>
 
         <div className="hidden items-center gap-7 lg:flex">

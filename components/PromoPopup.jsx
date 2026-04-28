@@ -4,8 +4,9 @@ import { AnimatePresence, motion } from "framer-motion";
 import { X } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useState } from "react";
+import frontAddImage from "../stackoviaadd.png";
 
-const STORAGE_KEY = "stacksphere-promo-popup-closed";
+const STORAGE_KEY = "stackovia-promo-popup-closed";
 
 export default function PromoPopup() {
   const [isOpen, setIsOpen] = useState(false);
@@ -84,8 +85,8 @@ export default function PromoPopup() {
               <X size={20} />
             </button>
             <Image
-              src="/frontADD.png"
-              alt="StackSphere promotional offer"
+              src={frontAddImage}
+              alt="Stackovia promotional offer"
               width={1200}
               height={900}
               className="h-auto w-full object-contain"

@@ -12,7 +12,7 @@ export default function Services() {
           <span className="eyebrow">What We Do</span>
           <h2 className="section-title">Transform Your Business With Custom Digital Solutions</h2>
           <p className="section-copy">
-            From business websites to ERP interfaces, StackSphere builds practical web systems that help companies present better, operate faster, and grow with confidence.
+            From business websites to ERP interfaces, Stackovia builds practical web systems that help companies present better, operate faster, and grow with confidence.
           </p>
         </div>
         <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">

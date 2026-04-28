@@ -1,5 +1,5 @@
 const testimonials = [
-  { quote: "StackSphere understood what we needed for a clean business website and kept the structure simple for customers to navigate.", name: "Usman R.", role: "Small business owner" },
+  { quote: "Stackovia understood what we needed for a clean business website and kept the structure simple for customers to navigate.", name: "Usman R.", role: "Small business owner" },
   { quote: "The school dashboard concept was clear, organized, and easy for our admin staff to review. The communication felt professional.", name: "Ayesha K.", role: "School admin" },
   { quote: "We needed an e-commerce interface that looked trustworthy without becoming complicated. The result matched our early-stage needs.", name: "Hamza M.", role: "E-commerce startup founder" },
 ];

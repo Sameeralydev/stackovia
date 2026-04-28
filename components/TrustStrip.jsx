@@ -15,7 +15,7 @@ export default function TrustStrip() {
                 <span className="mb-4 inline-flex rounded-full border border-cyan/20 bg-cyan/10 px-4 py-2 text-xs font-black uppercase tracking-[0.18em] text-cyan">
                   Trust Signals
                 </span>
-                <h2 className="max-w-3xl text-3xl font-black leading-tight tracking-tight text-white sm:text-4xl">
+                <h2 className="font-heading max-w-3xl text-3xl font-black leading-[1.15] text-white sm:text-4xl">
                   Built for Businesses That Need Speed, Quality & Scale
                 </h2>
               </div>

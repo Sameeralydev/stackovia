@@ -1,14 +1,14 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "StackSphere | Modern Web Development Company",
+  title: "Stackovia | Custom Coded Web Solutions",
   description:
-    "StackSphere builds custom websites, dashboards, ERP systems, school management systems, e-commerce web apps, and full-stack digital solutions.",
+    "Stackovia builds custom coded websites, web applications, dashboards, ERP systems, CRM systems, and business software using modern technologies.",
   keywords:
     "web development company, Next.js developer, React developer, ERP system, school management system, e-commerce website, dashboard development, custom web app, software company Pakistan, full stack developer",
   icons: {
-    icon: "/assets/stackspherelogo.png",
-    apple: "/assets/stackspherelogo.png",
+    icon: "/assets/stackoviaLogo.png",
+    apple: "/assets/stackoviaLogo.png",
   },
 };
 

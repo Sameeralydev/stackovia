@@ -49,7 +49,7 @@ export default function ProjectCard({ project, onOpen, featured = false }) {
           <span className="rounded-full bg-blue/10 px-3 py-1 text-xs font-black text-blue dark:bg-cyan/10 dark:text-cyan">{project.category}</span>
           <span className="text-xs font-bold text-slate-500 dark:text-slate-400">{project.timeline}</span>
         </div>
-        <h3 className={`${featured ? "text-3xl" : "text-2xl"} mt-4 font-black text-slateText dark:text-white`}>{project.title}</h3>
+        <h3 className={`${featured ? "text-3xl" : "text-2xl"} font-heading mt-4 font-black leading-[1.15] text-slateText dark:text-white`}>{project.title}</h3>
         <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-300">{project.description}</p>
 
         <div className="mt-5 grid gap-4 md:grid-cols-2">

@@ -48,10 +48,13 @@ export default function FloatingContact() {
     };
     if (!open) return undefined;
     const previousOverflow = document.body.style.overflow;
+    const previousHtmlOverflow = document.documentElement.style.overflow;
     document.body.style.overflow = "hidden";
+    document.documentElement.style.overflow = "hidden";
     window.addEventListener("keydown", onKey);
     return () => {
       document.body.style.overflow = previousOverflow;
+      document.documentElement.style.overflow = previousHtmlOverflow;
       window.removeEventListener("keydown", onKey);
     };
   }, [open]);
@@ -81,7 +84,7 @@ export default function FloatingContact() {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length) return;
     setForm(initialForm);
-    setSuccess("Thank you! Your request has been received. StackSphere will contact you soon.");
+    setSuccess("Thank you! Your request has been received. Stackovia will contact you soon.");
   };
 
   const whatsappHref = `https://wa.me/${siteConfig.whatsapp.replace(/\D/g, "")}`;
@@ -112,20 +115,21 @@ export default function FloatingContact() {
             aria-label="Project inquiry form"
           >
             <motion.aside
+              data-lenis-prevent
               initial={{ x: "100%" }}
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", damping: 30, stiffness: 260 }}
               onMouseDown={(event) => event.stopPropagation()}
-              className="h-screen w-full overflow-y-auto border-l border-slate-200 bg-white p-5 shadow-2xl dark:border-slate-800 dark:bg-slate-900 sm:max-w-[720px] sm:p-8"
+              className="h-screen w-full overflow-y-auto overscroll-contain border-l border-slate-200 bg-white p-5 shadow-2xl dark:border-slate-800 dark:bg-slate-900 sm:max-w-[720px] sm:p-8"
             >
               <div className="mb-7 flex items-start justify-between gap-4">
                 <div>
                   <span className="mb-3 inline-flex items-center rounded-full border border-cyan/25 bg-cyan/10 px-3 py-1 text-xs font-black text-cyan">
                     <BriefcaseBusiness className="mr-2 h-4 w-4" /> Business Inquiry
                   </span>
-                  <h2 className="bg-gradient-to-r from-blue to-cyan bg-clip-text text-4xl font-black tracking-tight text-transparent sm:text-5xl">Get In Touch</h2>
-                  <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-300">Tell us what you want to build. StackSphere will contact you soon.</p>
+                  <h2 className="font-heading bg-gradient-to-r from-blue to-cyan bg-clip-text text-4xl font-black leading-[1.15] text-transparent sm:text-5xl">Get In Touch</h2>
+                  <p className="mt-3 text-sm leading-7 text-slate-600 dark:text-slate-300">Tell us what you want to build. Stackovia will contact you soon.</p>
                 </div>
                 <button type="button" onClick={() => setOpen(false)} aria-label="Close inquiry form" className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-slate-200 text-slate-700 focus:outline-none focus:ring-4 focus:ring-cyan/20 dark:border-slate-700 dark:text-slate-100">
                   <X size={20} />
@@ -136,7 +140,7 @@ export default function FloatingContact() {
                 <div className="grid gap-4 sm:grid-cols-2">
                   <Field label="Full Name*" name="fullName" value={form.fullName} onChange={update} error={errors.fullName} placeholder="Your full name" />
                   <Field label="Email*" name="email" type="email" value={form.email} onChange={update} error={errors.email} placeholder="you@example.com" />
-                  <Field label="Phone Number*" name="phone" value={form.phone} onChange={update} error={errors.phone} placeholder="+92 300 0000000" />
+                  <Field label="Phone Number*" name="phone" value={form.phone} onChange={update} error={errors.phone} placeholder="03245676233" />
                   <Field label="Company Name*" name="companyName" value={form.companyName} onChange={update} error={errors.companyName} placeholder="Company or brand name" />
                   <Field label="Company URL" name="companyUrl" value={form.companyUrl} onChange={update} error={errors.companyUrl} placeholder="https://example.com" />
                   <Select label="Country / Region" name="region" value={form.region} onChange={update} options={regions} />
@@ -163,7 +167,7 @@ export default function FloatingContact() {
                   {errors.details && <p className="mt-1 text-xs font-bold text-red-500">{errors.details}</p>}
                 </div>
 
-                <Select label="I am looking for a job at StackSphere*" name="jobIntent" value={form.jobIntent} onChange={update} error={errors.jobIntent} options={["No, I want to discuss a project", "Yes, I am looking for a job"]} className="mt-5" />
+                <Select label="I am looking for a job at Stackovia*" name="jobIntent" value={form.jobIntent} onChange={update} error={errors.jobIntent} options={["No, I want to discuss a project", "Yes, I am looking for a job"]} className="mt-5" />
 
                 {success && <p className="mt-5 rounded-2xl border border-cyan/30 bg-cyan/10 px-4 py-3 text-sm font-bold text-cyan">{success}</p>}
 

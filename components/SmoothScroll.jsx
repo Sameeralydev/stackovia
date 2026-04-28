@@ -15,6 +15,7 @@ export default function SmoothScroll() {
       smoothWheel: true,
       syncTouch: false,
       touchMultiplier: 1,
+      prevent: (node) => node?.closest?.("[data-lenis-prevent]"),
     });
 
     let frameId = 0;

@@ -19,8 +19,8 @@ export default function WhyChooseUs() {
     <section className="overflow-hidden bg-navy py-20 text-white">
       <div className="section-shell grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
         <div>
-          <span className="mb-3 inline-flex rounded-full border border-cyan/30 bg-cyan/10 px-4 py-2 text-sm font-bold text-cyan">Why Choose StackSphere</span>
-          <h2 className="text-3xl font-black tracking-tight sm:text-4xl lg:text-5xl">A development partner focused on clarity, speed, and long-term value.</h2>
+          <span className="mb-3 inline-flex rounded-full border border-cyan/30 bg-cyan/10 px-4 py-2 text-sm font-bold text-cyan">Why Choose Stackovia</span>
+          <h2 className="font-heading text-3xl font-black leading-[1.15] sm:text-4xl lg:text-5xl">A development partner focused on clarity, speed, and long-term value.</h2>
           <p className="mt-5 text-base leading-8 text-slate-300">We keep projects practical: sharp UI, clean structure, editable content, and a delivery approach that supports real business outcomes instead of bloated features.</p>
         </div>
         <div className="grid gap-4 sm:grid-cols-2">

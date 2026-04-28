@@ -5,10 +5,10 @@ export default function About() {
     <section id="about" className="bg-white py-20 dark:bg-navy">
       <div className="section-shell grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
         <div>
-          <span className="eyebrow">About StackSphere</span>
+          <span className="eyebrow">About Stackovia</span>
           <h2 className="section-title">A focused two-developer brand for custom web solutions.</h2>
           <p className="section-copy">
-            StackSphere is a modern software development brand focused on building fast, scalable, and custom-coded digital solutions for businesses, startups, schools, and online stores.
+            Stackovia is a modern software development brand focused on building fast, scalable, and custom-coded digital solutions for businesses, startups, schools, and online stores.
           </p>
           <p className="mt-5 text-base leading-8 text-slate-600 dark:text-slate-300">
             We are two developers who care about quality, speed, clean code, and real business results. We build frontend, backend, and full-stack solutions with custom code instead of generic templates.

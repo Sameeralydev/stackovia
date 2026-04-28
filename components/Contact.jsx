@@ -43,7 +43,7 @@ export default function Contact() {
     setErrors(nextErrors);
     if (Object.keys(nextErrors).length) return;
     setForm(initialForm);
-    setSuccess("Thank you! Your project request has been received. StackSphere will contact you soon.");
+    setSuccess("Thank you! Your project request has been received. Stackovia will contact you soon.");
     window.setTimeout(() => setSuccess(""), 5000);
   };
 
@@ -67,7 +67,7 @@ export default function Contact() {
           <div className="grid gap-4 sm:grid-cols-2">
             <Field label="Full Name" name="fullName" value={form.fullName} onChange={update} error={errors.fullName} placeholder="Your full name" />
             <Field label="Email" name="email" type="email" value={form.email} onChange={update} error={errors.email} placeholder="you@example.com" />
-            <Field label="Phone Number" name="phone" value={form.phone} onChange={update} error={errors.phone} placeholder="+92 300 0000000" />
+            <Field label="Phone Number" name="phone" value={form.phone} onChange={update} error={errors.phone} placeholder="03245676233" />
             <Field label="Company Name" name="companyName" value={form.companyName} onChange={update} error={errors.companyName} placeholder="Company or brand name" />
             <Select label="Project Type" name="projectType" value={form.projectType} onChange={update} error={errors.projectType} options={projectTypes} />
             <Select label="Budget Range" name="budget" value={form.budget} onChange={update} error={errors.budget} options={budgets} />

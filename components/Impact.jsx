@@ -10,7 +10,7 @@ export default function Impact() {
       <div className="section-shell relative">
         <div className="max-w-3xl">
           <span className="mb-3 inline-flex rounded-full border border-cyan/30 bg-cyan/10 px-4 py-2 text-sm font-bold text-cyan">Impact</span>
-          <h2 className="text-3xl font-black tracking-tight sm:text-4xl lg:text-5xl">Realistic capability, clear execution, and startup-level momentum.</h2>
+          <h2 className="font-heading text-3xl font-black leading-[1.15] sm:text-4xl lg:text-5xl">Realistic capability, clear execution, and startup-level momentum.</h2>
           <p className="mt-5 text-base leading-8 text-slate-300">We keep the numbers honest while showing the capabilities clients can expect from a focused two-developer software brand.</p>
         </div>
         <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
