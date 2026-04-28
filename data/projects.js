@@ -39,6 +39,12 @@ export const projects = [
     solution: "A modular ERP-style interface planned around common business actions and future API integration.",
     benefit: "Organized workflows, fewer manual errors, and a practical foundation for custom business software.",
     preview: "erp",
+    previewImages: [
+      { src: "/assets/manutadashboard.PNG", alt: "Manuta ERP dashboard overview" },
+      { src: "/assets/manutareports.PNG", alt: "Manuta ERP reports dashboard" },
+      { src: "/assets/manutaparties.PNG", alt: "Manuta ERP parties management screen" },
+      { src: "/assets/manutasales.PNG", alt: "Manuta ERP sales order screen" },
+    ],
   },
   {
     title: "School Management System",
